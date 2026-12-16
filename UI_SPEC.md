@@ -1,0 +1,11 @@
+# Label Reserve — review-desk design contract
+
+Build a concise, useful pruning review desk from the completed saved evidence. Its first screen asks “What gets left out?” and immediately states the primary +7.4 percentage-point result, the interval including zero and the stronger full-data CE control. This is a benchmark experiment, not a clinical tool or a generally better loss.
+
+Use a garment-label/inspection-ledger composition: warm off-white canvas, deep aubergine ink, muted rust for discarded records and teal for retained records. Restrained thin seam-like rules and a single expressive SVG garment/class-retention drawing create identity without generic metric-card grids. Local licensed sans fonts, readable16–18px body,14px labels,44px controls and clear high-contrast focus. Exact numeric comparisons are always available beside the drawing. Charts use both words and color.
+
+Useful task: pick seed, arm, pruning epoch and observed or true class. Inspect retention and noise tradeoffs, compare all five arms’ final class recall, and export a review memo/selected evidence. Saved per-epoch curves and confusion matrices are disclosed on demand. Mark clean-reference CE as an oracle reference. Do not imply a browser model run or let a slider invent measured outcomes. A user-set reserve simulator, if added, must be separated as a recalculation from saved probability vectors, not a retrained model or inferred accuracy.
+
+Show all three paired primary differences and interval, plus per-class controls. The default is a predeclared first seed and first pruning epoch, not a favorable selected example. All15runs and48pruning events must match sealed outputs. Notes are local with clear/Undo; exports state source, protocol, hash and limitations. Missing or altered evidence blocks review/export with Retry; never substitute zero.
+
+Finite user-triggered SVG motion can illustrate a saved mask; it stops and respects reduced motion, visibility and offscreen state. Include static step selection. Test actual exports, notes, keyboard, phone/tablet overflow,200percent layout and error recovery. Record untested manual states explicitly. Publication requires exact-head CI and actual artifact/local/hosted byte equality plus native hosted interaction. No outreach or institutional endorsement.

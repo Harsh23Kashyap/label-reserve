@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "frozen_epoch_body_ast_exact_after_base_namespace_normalization": true,
+  "only_epoch_iteration_start_differs": "range(1,121) becomes range(checkpoint_epoch+1,121) for interrupted arm",
+  "model_math_or_selection_rules_changed": false,
+  "original_study_sha256": "7939248f656aef52860e3363d8fae155fc941979a0a799968097a3bdbbebf899",
+  "resume_runner_sha256": "5f810a7daea0ef573327851ffb5600a93233f70a873e43b23c03649853940275"
+}

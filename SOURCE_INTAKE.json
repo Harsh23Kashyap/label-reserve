@@ -1,0 +1,29 @@
+{
+  "name": "Mert Sabuncu",
+  "current_role": "Professor of Electrical and Computer Engineering at Cornell Tech and Cornell Engineering; secondary Radiology appointment",
+  "faculty_source": "https://www.cs.cornell.edu/people/mert-sabuncu",
+  "checked": "2026-12-15",
+  "original294_matches": [],
+  "campaign_prior_matches": [],
+  "availability": "Not inferred",
+  "paper": "https://proceedings.neurips.cc/paper_files/paper/2018/file/f2925f97bc13ad2852a7a551802feea0-Paper.pdf",
+  "paper_read": "Full633 extracted lines /11pages and full260line/3page separate supplement, including proofs and references",
+  "reference_repository": "https://github.com/AlanChou/Truncated-Loss",
+  "reference_head": "fef5908729a8e8446eb2d4ec327664cc6b11d6c6",
+  "reference_status": "README explicitly unofficial; no license; FashionMNIST omitted; test-selected pruning checkpoint disclosed. README/loss/main/model fully read, other acquired modules not yet read. Not republished or executed.",
+  "source_hashes": {
+    "sources/supplement.pdf": "ec5bf04036a4e439fdaf3cc58e52fbb5996d1455af72ede2a80060447e396d11",
+    "sources/paper.txt": "ae1cfd5f0ed2a52a798e9d2d9283e2853ade4872dfd52343626b1b9d5b662b94",
+    "sources/gce.pdf": "3a1d521171c9a91d86ba47b1494ffba6806dde2a42dcf70ba353241fac20f770",
+    "sources/supplement.txt": "73744e113fe18968c3042148b497f71fadbcc60ed00ab21e80ab9adc0f0595d5",
+    "sources/supplement.zip": "f9583009d5d52f7b34e34d81d466a0afb8406f50e1351b4a6cfb7a6a3549c6df",
+    "sources/reference/TruncatedLoss.py": "90063bb128e1bb6f4c83d59472d670bd4fdfde6792a93f1c76ffd38935f313df",
+    "sources/reference/README.md": "176acaf9d4f93efb4dcc8cd91a820b86aaafb5a879db71a290b679423c402707",
+    "sources/reference/utils.py": "04819960dd8ac2de9700c6bf9cbf7d07af8c6e59076d0ea5f5c16abe6165d1ae",
+    "sources/reference/main.py": "6f48fa8a41e61d071315a5a795b0ca47f1c1b0aa21f0478eb1478da41bc30db6",
+    "sources/reference/models/resnet.py": "1d1770a78c1a5cf22e754828938fddc40bafdd1c041944d6a54303b07bffc459",
+    "sources/reference/data/utils.py": "443e0a0fe03c63981d1e04bd1a4eb3c890a02e4e0e488ff903c1c3d2841e85c5",
+    "sources/reference/data/cifar.py": "9929603a94be8cf45bc1dbef0c3c6e4f0a7200d8a0f04c1150d86cd009ca545c"
+  },
+  "outreach": "None"
+}

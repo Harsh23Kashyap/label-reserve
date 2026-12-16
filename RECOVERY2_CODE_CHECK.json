@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "training_and_finalization_AST_identical_to_first_recovery": true,
+  "original_runner_unchanged": "7939248f656aef52860e3363d8fae155fc941979a0a799968097a3bdbbebf899",
+  "first_recovery_runner_sha256": "5f810a7daea0ef573327851ffb5600a93233f70a873e43b23c03649853940275",
+  "changes": "Only inventory expectations, attempt-specific markers/backups and progress metadata; no outcome tuning",
+  "next_epoch": 24,
+  "completed_arms_skipped": 8,
+  "new_arms_after_current": 6,
+  "inference_performed": false,
+  "second_runner_sha256": "4ee82a1714d45e58463d09b2940719e3904598ffde310852bd2901ff6b51a82c",
+  "new_checkpoint_hash_gate_added_before_execution": true
+}

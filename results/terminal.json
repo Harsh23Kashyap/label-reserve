@@ -1,0 +1,6 @@
+{
+  "completed_runs": 15,
+  "epochs_per_run": 120,
+  "finished_utc": "2026-12-16T02:43:52Z",
+  "continued_from_preserved_checkpoint": true
+}

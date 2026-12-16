@@ -1,0 +1,17 @@
+{
+  "device": "mps",
+  "seeds": [
+    20261215,
+    20261216,
+    20261217
+  ],
+  "arms": [
+    "ce",
+    "gce",
+    "truncated",
+    "reserved",
+    "clean_reference_ce"
+  ],
+  "epochs": 120,
+  "started_utc": "2026-12-14T18:44:22Z"
+}

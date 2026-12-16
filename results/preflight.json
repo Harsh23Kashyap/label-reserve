@@ -1,0 +1,104 @@
+[
+  {
+    "seed": 20261215,
+    "train": 49140,
+    "validation": 5460,
+    "true_train_counts": [
+      5400,
+      5400,
+      5400,
+      5400,
+      5400,
+      5400,
+      540,
+      5400,
+      5400,
+      5400
+    ],
+    "observed_train_counts": [
+      5400,
+      5400,
+      3228,
+      5429,
+      5371,
+      7582,
+      2712,
+      5327,
+      5400,
+      3291
+    ],
+    "corrupted_train": 10834,
+    "train_indices_sha256": "d5ce7afa653a8e8e390be5bec0dbf8ccdbdf058513626e1b6fd1007acecba916",
+    "val_indices_sha256": "781b43a4dc999ab029642a72e975e0b322071b52336881fe1a93150822a4807c",
+    "noisy_train_sha256": "e2d50752e9741487b3e55819ecc95b1e4a80760f2afe4f04e4fbda0b2ad070d7",
+    "noisy_val_sha256": "373be8b8a73e8c08ac1c1568bc8e0c8e6153dbc59c75616902f037ef1c24018c"
+  },
+  {
+    "seed": 20261216,
+    "train": 49140,
+    "validation": 5460,
+    "true_train_counts": [
+      5400,
+      5400,
+      5400,
+      5400,
+      5400,
+      5400,
+      540,
+      5400,
+      5400,
+      5400
+    ],
+    "observed_train_counts": [
+      5400,
+      5400,
+      3203,
+      5363,
+      5437,
+      7595,
+      2737,
+      5364,
+      5400,
+      3241
+    ],
+    "corrupted_train": 10858,
+    "train_indices_sha256": "f8de04d0a7c0d0bb29381b761606ae4b4995f799bed3f5b97b544d7c3732e9c3",
+    "val_indices_sha256": "9bc0766621dc84bfc6a1bbea3ae82cdd8d0742cdce7f117fe1eb93d7108491a2",
+    "noisy_train_sha256": "3fc8dc8b0042d14e92f69d203709d7f29fa87e23c2039336047682da0592cca2",
+    "noisy_val_sha256": "1f58a932fae0bde37df7bf147cdc51ba9ad8c2526226c8d52e11f5c8961b134f"
+  },
+  {
+    "seed": 20261217,
+    "train": 49140,
+    "validation": 5460,
+    "true_train_counts": [
+      5400,
+      5400,
+      5400,
+      5400,
+      5400,
+      5400,
+      540,
+      5400,
+      5400,
+      5400
+    ],
+    "observed_train_counts": [
+      5400,
+      5400,
+      3257,
+      5383,
+      5417,
+      7594,
+      2683,
+      5417,
+      5400,
+      3189
+    ],
+    "corrupted_train": 10925,
+    "train_indices_sha256": "e40c0b741c08a98e5f9126bd7b0bedfcd18814349376a15d33cc0ac213bf90dc",
+    "val_indices_sha256": "231183cf10170331935fcd53847e2a8f9102927cd4121f4e12b704c7c3ec744d",
+    "noisy_train_sha256": "09c83990bccb20df48258f8de45f1458dfb93a98c6ade56039d3d077eb998383",
+    "noisy_val_sha256": "f9f1d3b2b49d3f8cdc639784c4d85b3c0baf7d4022c93bc0ce4e834f1c5f2a08"
+  }
+]

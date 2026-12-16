@@ -1,0 +1,10 @@
+{
+  "started_utc": "2026-12-15T10:57:03Z",
+  "checkpoint_sha256": "f6e02b63397d8c77f5dd918d4c1194c8898690b05b6377edfcb98b6c50da0dbc",
+  "resume_seed": 20261216,
+  "resume_arm": "gce",
+  "next_epoch": 2,
+  "completed_arms_skipped": 6,
+  "original_study_unchanged": true,
+  "elapsed_note": "Active elapsed seconds continue from the previous epoch receipt; downtime and discarded partial-epoch work are not counted."
+}

@@ -1,0 +1,6 @@
+_site/
+.venv/
+__pycache__/
+data/
+checkpoints/
+.DS_Store

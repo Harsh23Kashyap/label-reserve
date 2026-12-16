@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "prediction_truth_arrays_matched_to_original_idx": 15,
+  "pruning_true_observed_clean_noisy_counts": 48,
+  "primary_decimal_differences": [
+    "0.103",
+    "0.031",
+    "0.088"
+  ],
+  "mean": "0.074",
+  "t95": [
+    "-0.02036454136639333368894749897792418499804",
+    "0.1683645413663933336889474989779241849980"
+  ],
+  "training_imported_or_executed": false,
+  "analysis_sha256": "32b1e998f33c374e92d57c1078032d099490f34c293b302fefb0630ee79a6fce"
+}

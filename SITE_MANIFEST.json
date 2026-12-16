@@ -1,0 +1,20 @@
+{
+  "files": {
+    "app.js": "bcd02404b215f55f1e931eb3e085b8ea93b83785b9365ed204de4841413775d3",
+    "evidence.json": "fc6cbd1fbcd780561c0e7faedbbc32b90f7107c3926fdf1818e863f63fdd0bf3",
+    "fonts/SOURCES.md": "615224800768b27f8dfcfe1227e06df5b7c2e58b413b605f8ef85cee1eb30a9d",
+    "fonts/fraunces/OFL.txt": "bdf4c22802eaf804f998195871c6b8938aac2ac14b2d78a8bd66a6f1eced833b",
+    "fonts/fraunces/SOURCE.txt": "4c9dd78ece3e6b8a375ac04cadabea490ca6ccdad9e4286bc49e7b18f417690c",
+    "fonts/fraunces/font-face.css": "95195bd410acf6b4c88d68fd9405157151bf1778b8680f0c8d634bdff02c7b14",
+    "fonts/fraunces/fraunces-italic-100-900-latin.woff2": "f778a593416db3991b96e334cea313e3f46e632c1187a670512cc786a9a23d0c",
+    "fonts/fraunces/fraunces-normal-100-900-latin.woff2": "a13be4a478091af9a71cf3dbeef2c8e94ef1f7a4e26cea745eb1cb9114faae98",
+    "fonts/libre-franklin/OFL.txt": "d7b2fe0ec746c8a34494bde36c0d13d1a9b8d1aa31eeb8b822593bde9ad8c406",
+    "fonts/libre-franklin/SOURCE.txt": "1fd58155be7870680cbaf23a55af38272252fbd402cc6b070d8758c5221eecd0",
+    "fonts/libre-franklin/font-face.css": "31b71c7bf1c106cfab9cdbfe02187372bc4dd322f2508fa551cb942164682883",
+    "fonts/libre-franklin/libre-franklin-italic-100-900-latin.woff2": "3623acc962b92a7c184854e25c8a82698a14dce1defed01d0ae2571e1f699d58",
+    "fonts/libre-franklin/libre-franklin-normal-100-900-latin.woff2": "d21d1545591ddfa2ce9c208879298e9086b1a8dba7c81d50b686c70a259e91e8",
+    "index.html": "779f3124838672ce277afd5d9e536255286212ec1b57ed1051ea305d1436bb81",
+    "integrity.js": "3c721e1a5a8d2fe54bbcd7950778b4bd778ef4c81c10a9f2286b52b47bfd0a1b",
+    "style.css": "ba2da12aa85a7394ac2674ffe01a6d8f2c6c66e47d982f628f5b9866c81753e2"
+  }
+}

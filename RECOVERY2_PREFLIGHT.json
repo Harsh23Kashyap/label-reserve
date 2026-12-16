@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "checkpoint": "checkpoints/20261216-reserved.pt",
+  "sha256": "161be4367af45f81d8cfe14375318c4ca1ec30789b7e931f5946f07df5411a86",
+  "epoch": 23,
+  "environment_versions_exact": true,
+  "data_and_original_source_unchanged": true,
+  "inference_performed": false,
+  "scientific_values_printed": false
+}
