@@ -1,5 +1,7 @@
 # Label Reserve
 
+[Study website](https://harsh23kashyap.github.io/label-reserve/)
+
 A saved-evidence review desk for a rare-class pruning experiment inspired by Zhang and Sabuncu’s [Generalized Cross Entropy Loss for Training Deep Neural Networks with Noisy Labels](https://proceedings.neurips.cc/paper_files/paper/2018/file/f2925f97bc13ad2852a7a551802feea0-Paper.pdf), NeurIPS 2018.
 
 The extension reserves at least 20% of each observed label while pruning. It tests an explicit tradeoff: retaining more rare-class examples may also retain corrupted labels. This is an authored Fashion-MNIST imbalance/corruption benchmark, not a medical experiment or an exact reproduction of a paper table.
